@@ -2,6 +2,7 @@
 
 Welcome to the official public release portal for **HalluciGate Master™**.  
 *(This repository hosts release binaries only. Proprietary source code remains private.)*
+HalluciGate Master™ — Bring-your-own-key AI cost & quality control plane that cuts token spend up to 88%, prevents hallucinations, stops runaway agent loops via Boredom Room™, and pairs across Desktop Runner, Mobile PWA, and Android TWA.
 
 ## 1-Click Install Options
 
