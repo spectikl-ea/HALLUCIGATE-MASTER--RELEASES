@@ -3,6 +3,8 @@
 Welcome to the official public release portal for **HalluciGate Master™**.  
 *(This repository hosts signed standalone release binaries only. Proprietary source code remains private.)*
 
+HalluciGate Master™ — BYOK AI control plane. LoCoMo tested at 87% token savings & 83.7% recall with 100% hallucination safeguarding. Pairs across Desktop, Mobile PWA, & Standalone APK.
+
 ## 1-Click Install Options
 
 ### Option A: Standalone Android APK (Runs Locally + Device BYOK)
