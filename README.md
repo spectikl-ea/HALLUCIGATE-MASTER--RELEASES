@@ -12,11 +12,11 @@ Download the signed standalone Android application package directly from Release
 
 **How the Standalone APK Works:**
 - **Sovereign Device BYOK**: Your Gemini, OpenAI, Anthropic, xAI Grok, OpenRouter, or local Ollama API keys stay strictly on your Android device and connect directly to your chosen upstream AI provider.
-- **Cloud-Protected Control Plane**: Pre-flight prompt compression, Threat Shield, and autonomous Loop Guard run remotely on the HalluciGate™ control plane at `https://ais-pre-4rkc75cxb7ggboky2e2mqt-702175325185.us-east1.run.app`—zero proprietary server code is shipped inside the mobile package.
+- **Cloud-Protected Control Plane**: Pre-flight prompt compression, Threat Shield, and autonomous Loop Guard run remotely on your HalluciGate™ control plane—zero proprietary server code is shipped inside the mobile package.
 - **Seamless Account & Billing Sync**: Manage subscriptions, usage savings, and paired device slots directly from your HalluciGate Master™ account.
 
 ### Option B: Instant Mobile PWA (iOS & Android — Zero Sideloading)
-1. Open **[https://ais-pre-4rkc75cxb7ggboky2e2mqt-702175325185.us-east1.run.app](https://ais-pre-4rkc75cxb7ggboky2e2mqt-702175325185.us-east1.run.app)** on your phone.
+1. Open **[https://spectikl-ea.github.io/HALLUCIGATE-MASTER-SWA/](https://spectikl-ea.github.io/HALLUCIGATE-MASTER-SWA/)** on your phone.
 2. Tap **Install Mobile PWA** (Chrome/Android) or **Share → Add to Home Screen** (iOS Safari).
 
 ## Activation & Licensing
