@@ -16,7 +16,7 @@ Download the signed standalone Android application package directly from Release
 - **Seamless Account & Billing Sync**: Manage subscriptions, usage savings, and paired device slots directly from your HalluciGate Master™ account.
 
 ### Option B: Instant Mobile PWA (iOS & Android — Zero Sideloading)
-1. Open **[https://spectikl-ea.github.io/HALLUCIGATE-MASTER-SWA/](https://spectikl-ea.github.io/HALLUCIGATE-MASTER-SWA/)** on your phone.
+1. Open **[https://hallucigate-master.onrender.com/](https://hallucigate-master.onrender.com/)** on your phone.
 2. Tap **Install Mobile PWA** (Chrome/Android) or **Share → Add to Home Screen** (iOS Safari).
 
 ## Activation & Licensing
