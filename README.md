@@ -11,8 +11,8 @@ Download the signed standalone Android application package directly from Release
 - **[Browse All Releases & SHA-256 Checksums](https://github.com/spectikl-ea/HALLUCIGATE-MASTER--RELEASES/releases)**
 
 **How the Standalone APK Works:**
-- **Sovereign Device BYOK**: Your Gemini, OpenAI, Anthropic, xAI Grok, OpenRouter, or local Ollama API keys stay strictly on your Android device and connect directly to your chosen upstream AI provider.
-- **Cloud-Protected Control Plane**: Pre-flight prompt compression, Threat Shield, and autonomous Loop Guard run remotely on your HalluciGate™ control plane—zero proprietary server code is shipped inside the mobile package.
+- **Device-Held BYOK**: Your Gemini, OpenAI, Anthropic, xAI Grok, OpenRouter, or local Ollama API keys stay on your Android device vault and are forwarded in memory only per request—never stored or logged on the gateway.
+- **Cloud-Protected Control Plane**: Active prompt compression, Threat Shield, and autonomous Loop Guard run remotely on your HalluciGate™ control plane—zero proprietary server code is shipped inside the mobile package.
 - **Seamless Account & Billing Sync**: Manage subscriptions, usage savings, and paired device slots directly from your HalluciGate Master™ account.
 
 ### Option B: Instant Mobile PWA (iOS & Android — Zero Sideloading)
@@ -20,4 +20,4 @@ Download the signed standalone Android application package directly from Release
 2. Tap **Install Mobile PWA** (Chrome/Android) or **Share → Add to Home Screen** (iOS Safari).
 
 ## Activation & Licensing
-An active **HalluciGate Master™** account and subscription/license key are required inside the app after installation. Subscriptions, upgrades, and device-slot licensing are managed through your HalluciGate Master™ account while your upstream BYOK API keys stay strictly on your device.
+An active **HalluciGate Master™** account and subscription/license key are required inside the app after installation. Subscriptions, upgrades, and device-slot licensing are managed through your HalluciGate Master™ account while your upstream BYOK API keys remain stored only on your device.
