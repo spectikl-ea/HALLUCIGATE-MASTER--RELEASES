@@ -7,7 +7,7 @@ Welcome to the official public release portal for **HalluciGate Master™**.
 
 ### Option A: Standalone Android APK (Thin BYOK Client)
 Download the signed standalone Android application package directly from Releases:
-- **[Download Standalone Android APK](https://github.com/spectikl-ea/HALLUCIGATE-MASTER--RELEASES/releases/latest/download/HalluciGate-Master-v3.1.0-Release.apk)**
+- **[Download Standalone Android APK](https://github.com/spectikl-ea/HALLUCIGATE-MASTER--RELEASES/releases/latest/download/HalluciGate-Master-v3.2.0-Release.apk)**
 - **[Browse All Releases & SHA-256 Checksums](https://github.com/spectikl-ea/HALLUCIGATE-MASTER--RELEASES/releases)**
 
 **How the Standalone APK Works:**
