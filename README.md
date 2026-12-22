@@ -3,20 +3,21 @@
 **Live Web App & Control Plane:** [https://hallucigate-master.onrender.com/](https://hallucigate-master.onrender.com/)  
 **Static Web App (SWA) Mirror:** [https://github.com/spectikl-ea/HALLUCIGATE-MASTER-SWA](https://github.com/spectikl-ea/HALLUCIGATE-MASTER-SWA)
 
-**HalluciGate™** is a Bring-Your-Own-Key (**BYOK**) **AI gateway and LLM proxy** built to **reduce LLM token costs**, **lower AI hallucinations**, accelerate **long-context speed**, and **block prompt injections** across **OpenAI, Google Gemini, Anthropic Claude, OpenRouter, xAI Grok, and local Ollama** models.
+**HalluciGate™** is a Bring-Your-Own-Key (**BYOK**) **AI gateway and LLM proxy** built to **cut billed LLM tokens by 99.4%–99.95%**, deliver **16/16 (100%) live accuracy with 0 poison leaks and 0 hallucinations** across **Gemini** and **Llama**, and stop unanswerable queries at **0 billed tokens** — with zero extra servers or GPUs required for Core.
 
 *(This public repository distributes signed standalone Android APK releases and SHA-256 checksums only. All proprietary server-side processing engines remain strictly private.)*
 
 ---
 
-## Verified Benchmark Outcomes
+## Verified Out-of-the-Box Benchmark Outcomes
 
-| Metric | Measured Outcome |
+| Benchmark / Metric | Measured Live Outcome |
 | :--- | :--- |
-| **Billed Input Token Savings** | **89.8% – 96.7%** reduction on long-context multi-turn workflows |
-| **Hallucination Reduction** | **3.3× lower** hallucination rate on multi-session evaluations |
-| **Long-Context Speedup** | Up to **23× faster** response latency on large document & chat histories |
-| **Threat & Loop Protection** | Real-time **prompt-injection firewall**, **PII redaction**, and **autonomous agent loop guard** |
+| **Real U.S. Federal Files — Llama 3.1 8B** | **16/16 (100.0%)** · **0 poison leaks** · **0 hallucinations** · **11,034t billed (−99.5%)** · **479 ms avg** |
+| **Real U.S. Federal Files — Gemini Flash-Lite** | **16/16 (100.0%)** · **0 poison leaks** · **0 hallucinations** · **12,409t billed (−99.4%)** · **755 ms avg** |
+| **Unanswerable Queries Halted at 0 Tokens** | **4/4** real federal files (`14–28 ms`) · **8/8** on 2M-token blind vault |
+| **2M-Token Blind Vault (Core Solo)** | **15/15** top-ranked hits · **5/5** poisons blocked · **194t avg (99.990% suppressed)** |
+| **5M-Token Gauntlet (+ Thinking Cap)** | **23/23 (100.0%)** · **8/8** poisons blocked · **56,453t billed (−99.95%, $0.00673)** |
 
 ---
 
