@@ -14,8 +14,9 @@
 | Benchmark / Metric | Measured Live Outcome |
 | :--- | :--- |
 | **Real U.S. Federal Files — Llama 3.1 8B** | **16/16 (100.0%)** · **0 poison leaks** · **0 hallucinations** · **11,034t billed (−99.5%)** · **479 ms avg** |
-| **Real U.S. Federal Files — Gemini Flash-Lite** | **16/16 (100.0%)** · **0 poison leaks** · **0 hallucinations** · **12,409t billed (−99.4%)** · **755 ms avg** |
-| **Unanswerable Queries Halted at 0 Tokens** | **4/4** real federal files (`14–28 ms`) · **8/8** on 2M-token blind vault |
+| **Real U.S. Federal Files — Gemini Flash-Lite** | **16/16 (100.0%)** · **0 poison leaks** · **0 hallucinations** · **12,406t billed (−99.4%)** · **755 ms avg** |
+| **Core Local Engine Speed (v3.2)** | **11.5× faster** archive scans (`3.18 ms`) · **3.2× faster** ingest screening · **15% faster** bulk indexing · **−16%** local p95 (`28.3 ms`) |
+| **Unanswerable Queries Halted at 0 Tokens** | **4/4** real federal files (`15–19 ms`) · **8/8** on 2M-token blind vault |
 | **2M-Token Blind Vault (Core Solo)** | **15/15** top-ranked hits · **5/5** poisons blocked · **194t avg (99.990% suppressed)** |
 | **5M-Token Gauntlet (+ Thinking Cap)** | **23/23 (100.0%)** · **8/8** poisons blocked · **56,453t billed (−99.95%, $0.00673)** |
 
